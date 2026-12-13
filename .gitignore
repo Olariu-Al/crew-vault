@@ -1,0 +1,6 @@
+.env*
+!.env.example
+.1claw/
+.venv/
+__pycache__/
+.pytest_cache/
